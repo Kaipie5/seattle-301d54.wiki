@@ -15,6 +15,7 @@ Pair programming improves social skills and prepares you to work at a business.
 THE DOM!!!!
 Stands for document object model.
 Is built as a tree model to help understand the flow of html. 
+
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5a/DOM-model.svg)
 
 jQuery - Incredible library to allow for more efficient and powerful interactions with javascript, html, and css
