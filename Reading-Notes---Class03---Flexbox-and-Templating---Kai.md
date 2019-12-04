@@ -19,3 +19,8 @@ Using {{{}}} will leave the context as it is: Hello
 
     <!-- Here the context is each individual person. So we can access its properties directly: -->
     <p>{{firstName}} {{lastName}}</p>
+
+FLEX IS AMAZING
+
+Really cute game:
+https://flexboxfroggy.com/
